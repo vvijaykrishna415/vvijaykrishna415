@@ -42,6 +42,9 @@ Hi 👋, I'm Vijay Krishna, a Computer Science student passionate about programm
 - 📍 Based in India
 
 
+
+## ⭐ Featured Projects
+
 <h2 align="center">🚀 Featured Projects</h2>
 
 <table align="center">
@@ -82,9 +85,6 @@ A Python and OpenCV based mini project for milk image analysis.
 </td>
 </tr>
 </table>
-
-
-## ⭐ Featured Projects
 
 ## 🛠️ Tech Stack
 
