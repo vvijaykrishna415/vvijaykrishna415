@@ -1,9 +1,5 @@
 ## Hi there 👋
 
-
-<p align="center">
-  <img src="banner.png" width="100%">
-</p>
 <!--
 **vvijaykrishna415/vvijaykrishna415** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
