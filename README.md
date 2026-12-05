@@ -16,6 +16,19 @@ Here are some ideas to get you started:
 -->
 ## 🌐 Connect With Me
 
+
+<p align="center">
+  <a href="https://github.com/vvijaykrishna415">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?logo=github">
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin">
+  </a>
+  <a href="https://www.instagram.com/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-purple?logo=instagram">
+  </a>
+</p>
+
 ## 🚀 About Me
 
 ## ⭐ Featured Projects
