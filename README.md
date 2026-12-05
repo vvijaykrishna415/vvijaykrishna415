@@ -86,6 +86,10 @@ A Python and OpenCV based mini project for milk image analysis.
 </tr>
 </table>
 
+
+<a href="YOUR_PROJECT_REPOSITORY_URL">
+  View Project →
+</a>
 ## 🛠️ Tech Stack
 
 ## 🧠 LeetCode Statistics
