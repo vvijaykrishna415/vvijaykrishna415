@@ -119,6 +119,13 @@ A Python and OpenCV based mini project for milk image analysis.
 
 ## 🧠 LeetCode Statistics
 
+<h2 align="center">🧩 LeetCode Statistics</h2>
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode Statistics">
+</p>
+
+
 ## 📊 GitHub Analytics
 
 ## 🔥 Contribution Graph
