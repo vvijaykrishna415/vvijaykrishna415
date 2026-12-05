@@ -90,7 +90,32 @@ A Python and OpenCV based mini project for milk image analysis.
 <a href="YOUR_PROJECT_REPOSITORY_URL">
   View Project →
 </a>
+
+
+
 ## 🛠️ Tech Stack
+
+
+<h2 align="center">🛠️ Tech Stack & Skills</h2>
+
+<h3 align="center">Programming Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js" />
+</p>
+
+<h3 align="center">Frameworks & Libraries</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flask,opencv" />
+</p>
+
+<h3 align="center">Tools & Technologies</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=github,git,vscode,sqlite" />
+</p>
+
 
 ## 🧠 LeetCode Statistics
 
