@@ -132,6 +132,23 @@ https://leetcode.com/u/szlhMAkmqQ/
 
 ## 📊 GitHub Analytics
 
+<h2 align="center">📊 GitHub Analytics & Activity</h2>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vvijaykrishna415&show_icons=true&theme=radical&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vvijaykrishna415&layout=compact&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=vvijaykrishna415&theme=radical&hide_border=true" />
+</p>
+
+<h3 align="center">🔥 Contribution Activity</h3>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=vvijaykrishna415&theme=redical&hide_border=true" />
+</p>
+
 ## 🔥 Contribution Graph
 
 ## 🤝 Let's Connect
