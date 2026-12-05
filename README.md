@@ -166,3 +166,25 @@ https://leetcode.com/u/szlhMAkmqQ/
 </p>
 
 ## 🤝 Let's Connect
+
+<hr>
+
+<h2 align="center">✨ Thanks for Visiting My Profile! ✨</h2>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vvijaykrishna415&label=Profile%20Views&color=red&style=for-the-badge" alt="Profile Views">
+</p>
+
+<h3 align="center">
+  💻 Code • Learn • Build • Repeat 🚀
+</h3>
+
+<p align="center">
+  <i>Building my skills one project at a time.</i>
+</p>
+
+<p align="center">
+  ⭐ Feel free to explore my repositories and connect with me!
+</p>
+
+<h3 align="center">Made with ❤️ by Vijay Krishna</h3>
