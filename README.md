@@ -31,8 +31,6 @@ Here are some ideas to get you started:
 
 ## 🚀 About Me
 
-## 🚀 About Me
-
 Hi 👋, I'm Vijay Krishna, a Computer Science student passionate about programming and technology.
 
 - 🎓 B.Tech Computer Science Student
@@ -43,6 +41,47 @@ Hi 👋, I'm Vijay Krishna, a Computer Science student passionate about programm
 - 🎯 Goal: Become a Skilled Software Developer
 - 📍 Based in India
 
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table align="center">
+<tr>
+<td width="50%">
+<h3 align="center">🗳️ Online Voting System</h3>
+<p align="center">
+A web-based voting application built using Python and Flask.
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-Developer-blue?logo=python">
+<img src="https://img.shields.io/badge/Flask-Web_App-black?logo=flask">
+</p>
+</td>
+
+<td width="50%">
+<h3 align="center">📸 Smart Student Attendance</h3>
+<p align="center">
+An attendance system integrating QR codes and facial recognition.
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-Developer-blue?logo=python">
+<img src="https://img.shields.io/badge/OpenCV-Computer_Vision-green?logo=opencv">
+</p>
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+<h3 align="center">🥛 Milk Health Analyzer</h3>
+<p align="center">
+A Python and OpenCV based mini project for milk image analysis.
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-Developer-blue?logo=python">
+<img src="https://img.shields.io/badge/OpenCV-Image_Processing-green?logo=opencv">
+</p>
+</td>
+</tr>
+</table>
 
 
 ## ⭐ Featured Projects
