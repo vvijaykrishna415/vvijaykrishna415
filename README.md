@@ -31,6 +31,20 @@ Here are some ideas to get you started:
 
 ## 🚀 About Me
 
+## 🚀 About Me
+
+Hi 👋, I'm Vijay Krishna, a Computer Science student passionate about programming and technology.
+
+- 🎓 B.Tech Computer Science Student
+- 💻 Interested in Python Development
+- 🐍 Currently Learning Data Science
+- 🧠 Practicing Problem Solving on LeetCode
+- 🚀 Building Real-World Python Projects
+- 🎯 Goal: Become a Skilled Software Developer
+- 📍 Based in India
+
+
+
 ## ⭐ Featured Projects
 
 ## 🛠️ Tech Stack
